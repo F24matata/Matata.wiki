@@ -1,29 +1,29 @@
 Class: User
- * Responsibilities:
+* Responsibilities:
     Maintain user profile
     Join or leave waiting lists
     Accept or decline invitations
- * Collaborators:
+* Collaborators:
     Event
     Notification
     QR Code
 
 Class: Organizer
-  Responsibilities:
+* Responsibilities:
     Maintain facility profile
     Create and manage Events
     Maintain participant lists
-  Collaborators:
+* Collaborators:
     Event
     Notification
     QR Code
     Image Manager
 
 Class: Administrator
-  Responsibilities:
+* Responsibilities:
     Monitor all events, profiles, images, QR code data
     Remove contents and facilities that violate app policy
-  Collaborators
+* Collaborators
     Event
     User
     Organizer
@@ -31,46 +31,46 @@ Class: Administrator
     Image Manager
 
 Class: Event
-  Responsibilities:
+* Responsibilities:
     Store and manage event information
     Manage waiting list and pooling system
     Handle cancellations and re-selection
-  Collaborators:
+* Collaborators:
     User
     Organizer
     Administrator
     Notification
 
 Class: Notification
-  Responsibilities:
+* Responsibilities:
     Send notifications to entrants and organizers
     Provide opt out options
-  Collaborators:
+* Collaborators:
     Event
     User
     Organizer
 
 Class: QR Code
-  Responsibilities:
+* Responsibilities:
     Generate and store QR codes for events
     Handle QR code scanning
-  Collaborators:
+* Collaborators:
     Event
     User
     Organizer
     Administrator
 
 Class Firebase
-  Responsibilities
+* Responsibilities
     Store event and user data
-  Collaborators:
+* Collaborators:
     Event
     Administrator
 
 Class Image Manager
-  Responsibilities:
+* Responsibilities:
     Upload or remove images
-  Collaborators:
+* Collaborators:
     Event
     Organizer
     Administrator
