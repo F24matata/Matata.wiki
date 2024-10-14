@@ -1,9 +1,9 @@
 Class: User
-  Responsibilities:
+ * Responsibilities:
     Maintain user profile
     Join or leave waiting lists
     Accept or decline invitations
-  Collaborators:
+ * Collaborators:
     Event
     Notification
     QR Code
